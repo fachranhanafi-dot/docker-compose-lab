@@ -14,3 +14,11 @@ Orkestrasi layanan database PostgreSQL 16 dan antarmuka web Adminer menggunakan 
 2. Sesuaikan kredensial di dalam file `.env`
 3. Jalankan layanan: `docker compose up -d`
 4. Akses dari mesin lokal via SSH Tunnel: `ssh -L 8081:127.0.0.1:8081 user@server-ip`
+
+## Dokumentasi & Hasil Pengujian
+
+### 1. Status Container & Healthcheck
+![Status Container Docker](docker-ps.png)
+
+### 2. Akses Adminer via SSH Tunnel
+![Tampilan Web Adminer](adminer-ui.png)
